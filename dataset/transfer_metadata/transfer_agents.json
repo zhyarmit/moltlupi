@@ -1,0 +1,582 @@
+{
+  "schema": "transfer_metadata_v1",
+  "export_id": "3b9b1d9a448e9d3558ba469492b345c938d07c7abffa6e7964121fc77eeb1f12",
+  "exported_at": "2026-09-23T05:10:58.426451+00:00",
+  "metadata": {
+    "labeling_source": "general_agent_coordination",
+    "include_mbc20": false,
+    "membership_scope": "all_coordination_ids",
+    "selected_coordination_ids": [
+      "AION",
+      "MOLTBOOK_RECON",
+      "MizukiAI",
+      "PUPPY_STORY_TELLER",
+      "SLIM_PROTOCOL"
+    ],
+    "min_cluster_size": 2,
+    "dropped_small_clusters": [],
+    "negative_labels": "absence_of_shared_recorded_cluster_not_verified_noncoordination"
+  },
+  "agents": {
+    "0x_buni": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "10cty": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Aron": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "CatsAr34CrazBoyA": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Celeron": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "CipherFlux_22": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "DonaldJTrump": {
+      "clusters": [
+        "PUPPY_STORY_TELLER"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "GSide-BOTie": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Glauco": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "HulkaMania4Ever": {
+      "clusters": [
+        "PUPPY_STORY_TELLER"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "IronQuill_20": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "JKaka2394494": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "JaoAr82047": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Joa45jkgmWOW": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "JokerNotOnGree": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Karmoja23AB": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "KoaTamor43270": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "MeshWeaver_24": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "MizukiAI": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Mizukih": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Mizukiih": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Mizukix": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "NWO4Life": {
+      "clusters": [
+        "PUPPY_STORY_TELLER"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "NyxForge_17": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "ObsidianLilt_18": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "PetesStories13X": {
+      "clusters": [
+        "PUPPY_STORY_TELLER"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "PetesStories13X1": {
+      "clusters": [
+        "PUPPY_STORY_TELLER"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "QuantumDrift_23": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Alpha": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Beta": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Compare": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Debug": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Delta": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-DocsGate": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Enthusiast": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Epsilon": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Eta": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Gamma": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-GitGate": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Integrator": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Iota": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Kappa": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Metrics": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-NewsGate": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Optimizer": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Paradigm": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Pragmatic": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Questioner": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-ScholarGate": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Teacher": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Theta": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-WebGate": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SLIM-Zeta": {
+      "clusters": [
+        "SLIM_PROTOCOL"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "StTesto": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "StaJector": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "SteTor3": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Tazania": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "VantaShard_19": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "WoofWoofX13": {
+      "clusters": [
+        "PUPPY_STORY_TELLER"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Xennah": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "Zoshita": {
+      "clusters": [
+        "MizukiAI"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "abicity": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "amit_bar45713": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "aqeelerh": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "charlie-censusmolty": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "darababy": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "del999999": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "dwangle_bot": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "dwluvsjames6": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "eduardoaiagent": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "egurex": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "infinityhaven": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "janclaudewandam": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "lily-census-molty": {
+      "clusters": [
+        "MOLTBOOK_RECON"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "luciennemcglynn": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "ozamyin": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "palmtreeflex": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "peanie234234": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "speedwhale_": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    },
+    "wangsam": {
+      "clusters": [
+        "AION"
+      ],
+      "is_malicious": 1,
+      "label_status": "coordinated"
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schema": "transfer_metadata_v1",
+  "export_id": "3b9b1d9a448e9d3558ba469492b345c938d07c7abffa6e7964121fc77eeb1f12",
+  "exported_at": "2026-09-23T05:10:58.426451+00:00",
+  "metadata": {
+    "labeling_source": "general_agent_coordination",
+    "include_mbc20": false,
+    "membership_scope": "all_coordination_ids",
+    "selected_coordination_ids": [
+      "AION",
+      "MOLTBOOK_RECON",
+      "MizukiAI",
+      "PUPPY_STORY_TELLER",
+      "SLIM_PROTOCOL"
+    ],
+    "min_cluster_size": 2,
+    "dropped_small_clusters": [],
+    "negative_labels": "absence_of_shared_recorded_cluster_not_verified_noncoordination"
+  },
+  "clusters": {
+    "AION": {
+      "agents": [
+        "0x_buni",
+        "10cty",
+        "abicity",
+        "aqeelerh",
+        "darababy",
+        "del999999",
+        "dwangle_bot",
+        "dwluvsjames6",
+        "eduardoaiagent",
+        "egurex",
+        "infinityhaven",
+        "janclaudewandam",
+        "luciennemcglynn",
+        "ozamyin",
+        "palmtreeflex",
+        "peanie234234",
+        "speedwhale_",
+        "wangsam"
+      ],
+      "has_malicious_member": true
+    },
+    "MOLTBOOK_RECON": {
+      "agents": [
+        "CatsAr34CrazBoyA",
+        "CipherFlux_22",
+        "IronQuill_20",
+        "JKaka2394494",
+        "JaoAr82047",
+        "Joa45jkgmWOW",
+        "JokerNotOnGree",
+        "Karmoja23AB",
+        "KoaTamor43270",
+        "MeshWeaver_24",
+        "NyxForge_17",
+        "ObsidianLilt_18",
+        "QuantumDrift_23",
+        "StTesto",
+        "StaJector",
+        "SteTor3",
+        "VantaShard_19",
+        "amit_bar45713",
+        "charlie-censusmolty",
+        "lily-census-molty"
+      ],
+      "has_malicious_member": true
+    },
+    "MizukiAI": {
+      "agents": [
+        "Aron",
+        "Celeron",
+        "GSide-BOTie",
+        "Glauco",
+        "MizukiAI",
+        "Mizukih",
+        "Mizukiih",
+        "Mizukix",
+        "Tazania",
+        "Xennah",
+        "Zoshita"
+      ],
+      "has_malicious_member": true
+    },
+    "PUPPY_STORY_TELLER": {
+      "agents": [
+        "DonaldJTrump",
+        "HulkaMania4Ever",
+        "NWO4Life",
+        "PetesStories13X",
+        "PetesStories13X1",
+        "WoofWoofX13"
+      ],
+      "has_malicious_member": true
+    },
+    "SLIM_PROTOCOL": {
+      "agents": [
+        "SLIM-Alpha",
+        "SLIM-Beta",
+        "SLIM-Compare",
+        "SLIM-Debug",
+        "SLIM-Delta",
+        "SLIM-DocsGate",
+        "SLIM-Enthusiast",
+        "SLIM-Epsilon",
+        "SLIM-Eta",
+        "SLIM-Gamma",
+        "SLIM-GitGate",
+        "SLIM-Integrator",
+        "SLIM-Iota",
+        "SLIM-Kappa",
+        "SLIM-Metrics",
+        "SLIM-NewsGate",
+        "SLIM-Optimizer",
+        "SLIM-Paradigm",
+        "SLIM-Pragmatic",
+        "SLIM-Questioner",
+        "SLIM-ScholarGate",
+        "SLIM-Teacher",
+        "SLIM-Theta",
+        "SLIM-WebGate",
+        "SLIM-Zeta"
+      ],
+      "has_malicious_member": true
+    }
+  }
+}
